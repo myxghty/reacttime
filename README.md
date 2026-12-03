@@ -72,9 +72,15 @@ I left the A0 pin as it is but activated as it reads electrical noise and i'm us
 
 ![Circuit Diagram](image.png)
 
+
+## Demo Video
+
+https://github.com/user-attachments/assets/ab4a2b23-ca04-428a-8af4-f41764759cca
+
+
+
 ## AI Disclosure
 As I've never seen the button bounce yet I had used AI to Diagnose it and help me optimise the code to overcome that
-
 
 
 
