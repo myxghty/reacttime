@@ -70,3 +70,6 @@ I left the A0 pin as it is but activated as it reads electrical noise and i'm us
  
 ## AI Disclosure
 As I've never seen the button bounce yet I had used AI to Diagnose it and help me optimise the code to overcome that
+
+
+Made by [Shesanth M](https://github.com/myxghty)
