@@ -23,7 +23,7 @@ A Real Life reaction time test built on an Arduino Mega(this was the only arduin
 | < 600 ms | Bit slow... |
 | 600 ms+ | Wake up! :) |
 
-# Things I found hard
+## Things I found hard
 Since I was not using the proper button, this button does the "button bounce" (when 1 press registers as 2 or more presses) I fixed that by adding a delay after a press to make sure that doesn't happen 
  
 ## Hardware
@@ -68,5 +68,5 @@ I left the A0 pin as it is but activated as it reads electrical noise and i'm us
 | `TIMEOUT_MS` | 3000 | Time before "Too slow!" |
 | `RESULT_MS` | 5000 | How long the result stays on screen |
  
-# AI Disclosure
+## AI Disclosure
 As I've never seen the button bounce yet I had used AI to Diagnose it and help me optimise the code to overcome that
