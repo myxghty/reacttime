@@ -45,8 +45,8 @@ Since I was not using the proper button, this button does the "button bounce" (w
 | | SCL | Pin 21 |
 | Button | one leg | Pin 2 |
 | | other leg (diagonal) | GND |
-| Buzzer | + (long leg) | Pin 8 |
-| | − (short leg) | GND |
+| Buzzer | + | Pin 8 |
+| | −  | GND |
  
 I left the A0 pin as it is but activated as it reads electrical noise and i'm using that for true randomness
  
